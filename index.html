@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>快比價 - 商品比價網站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>快比價</h1>
+      <p>輸入商品名稱，一次比較多家通路價格</p>
+      <form id="search-form" class="search-bar">
+        <input id="search-input" type="text" placeholder="例如：iPhone 15、無線耳機、咖啡機" />
+        <button type="submit">立即比價</button>
+        <button type="button" id="reset-btn" class="secondary">清除</button>
+      </form>
+      <div class="quick-actions" aria-label="快速試用關鍵字">
+        <span>快速試用：</span>
+        <button type="button" class="chip" data-keyword="iPhone 15">iPhone 15</button>
+        <button type="button" class="chip" data-keyword="WH-1000XM5">WH-1000XM5</button>
+        <button type="button" class="chip" data-keyword="咖啡機">咖啡機</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="filters">
+        <label>
+          排序方式
+          <select id="sort-select">
+            <option value="price-asc">價格由低到高</option>
+            <option value="price-desc">價格由高到低</option>
+            <option value="rating-desc">評分由高到低</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="preview-tip" aria-label="預覽試用說明">
+        <p>
+          預覽試用建議：先點「快速試用」按鈕，再切換排序方式；若要重來可按「清除」。
+        </p>
+      </section>
+
+      <section>
+        <h2 id="result-title">熱門商品</h2>
+        <p id="summary" class="summary"></p>
+        <div id="product-list" class="product-grid"></div>
+      </section>
+    </main>
+
+    <template id="card-template">
+      <article class="card">
+        <h3 class="name"></h3>
+        <p class="store"></p>
+        <p class="price"></p>
+        <p class="meta"></p>
+        <a class="buy-link" href="#" target="_blank" rel="noreferrer">前往購買</a>
+      </article>
+    </template>
+
+    <footer>
+      <small>資料為示意用途，實際價格以通路頁面為準。</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
