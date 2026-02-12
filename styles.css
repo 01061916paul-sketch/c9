@@ -1,0 +1,162 @@
+:root {
+  color-scheme: light;
+  font-family: "Noto Sans TC", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  background: #f5f7fb;
+  color: #20273a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.hero {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #fff;
+  padding: 3rem 1.25rem;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.search-bar {
+  margin: 1rem auto 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  max-width: 860px;
+}
+
+.search-bar input,
+.search-bar button,
+select,
+.chip {
+  border: none;
+  border-radius: 0.6rem;
+  font-size: 1rem;
+  padding: 0.8rem 1rem;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-bar button,
+.chip {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.search-bar button {
+  background: #fbbf24;
+  color: #111827;
+}
+
+.search-bar .secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.quick-actions {
+  margin-top: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0.45rem 0.8rem;
+}
+
+
+.preview-tip {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1e3a8a;
+  border-radius: 0.6rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.preview-tip p {
+  margin: 0;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2.5rem;
+}
+
+.filters {
+  margin-bottom: 1rem;
+}
+
+.summary {
+  color: #4b5563;
+  margin-top: 0;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 0.8rem;
+  box-shadow: 0 8px 24px rgba(31, 41, 55, 0.08);
+  padding: 1rem;
+}
+
+.card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.price {
+  color: #dc2626;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0.2rem 0;
+}
+
+.meta,
+.store {
+  margin: 0.25rem 0;
+  color: #4b5563;
+}
+
+.buy-link {
+  display: inline-block;
+  margin-top: 0.6rem;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+footer {
+  text-align: center;
+  color: #6b7280;
+  padding: 1rem;
+}
+
+@media (max-width: 640px) {
+  .search-bar {
+    flex-direction: column;
+  }
+}
